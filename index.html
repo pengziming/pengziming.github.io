@@ -1,274 +1,259 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ziming Peng is a PhD candidate in astronomy at the Chinese University of Hong Kong. Research interests include gas-phase metallicity, galaxy scaling relations, and integral-field spectroscopy.">
-
-<title>Ziming Peng | PhD Candidate in Astronomy | CUHK</title>
-
-<style>
-
-body {
-    font-family: "Source Serif 4", serif;
-    margin: 0;
-    padding: 0;
-    background-color: #000000;
-    color: #ffffff;
-}
-
-p {
-    font-size: 18px;
-}
-
-.container {
-    max-width: 800px;
-    margin: auto;
-    padding: 40px;
-}
-
-
-header {
-    display: flex;
-    align-items: center;
-    margin-bottom: 40px;
-}
-
-header img {
-    width: 200px;
-    border-radius: 1px;
-    margin-bottom: 15px;
-    margin-right: 30px;
-}
-
-
-
-h1 {
-    margin-bottom: 5px;
-}
-
-.chinese-name {
-    margin-top: 8px;
-    font-size: 30px;
-    color: #e3e3e3;
-    letter-spacing: 1px;
-}
-
-nav {
-    margin-top: 15px;
-}
-
-nav a {
-    margin: 0 10px;
-    text-decoration: none;
-    color: #07a5ee;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-section {
-    margin-top: 40px;
-}
-
-h2 {
-    border-bottom: 1px solid #020202;
-    padding-bottom: 5px;
-}
-
-footer {
-    margin-top: 60px;
-    font-size: 14px;
-    color: #666;
-    text-align: center;
-}
-
-a:link {
-    color: #07a5ee;
-    text-decoration: none;
-}
-
-a:visited {
-    color: #07a5ee;
-}
-
-a:hover {
-    color: #07a5ee;
-    text-decoration: underline;
-}
-
-a:active {
-    color: #07a5ee;
-}
-
-@media (max-width: 768px) {
-
-    header {
-        display: block;
-        text-align: center;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ziming Peng is a PhD candidate in astronomy at the Chinese University of Hong Kong, studying galaxy evolution and the interstellar medium.">
+  <meta name="theme-color" content="#f7f5f0">
+  <title>Ziming Peng | Astronomy</title>
+  <style>
+    :root {
+      --paper: #f7f5f0;
+      --surface: #fffdf9;
+      --ink: #17221d;
+      --muted: #607069;
+      --accent: #176b55;
+      --accent-dark: #0f4d3c;
+      --line: #d9ded8;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
 
-    header img {
-        margin: 0 auto 20px auto;
-        display: block;
-        width: 70%;
-        max-width: 250px;
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .header-text {
-        max-width: 100%;
+    a { color: var(--accent); text-underline-offset: 0.2em; }
+    a:hover { color: var(--accent-dark); }
+    a:focus-visible { outline: 3px solid #e2b64d; outline-offset: 4px; border-radius: 2px; }
+
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
+      background: color-mix(in srgb, var(--paper) 92%, transparent);
+      backdrop-filter: blur(12px);
     }
 
-    nav {
-        margin-top: 15px;
+    .nav-inner {
+      max-width: 1040px;
+      min-height: 68px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
     }
 
-}
+    .wordmark {
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+    }
 
-</style>
+    nav ul { display: flex; gap: 26px; margin: 0; padding: 0; list-style: none; }
+    nav a { color: var(--muted); font-size: 0.88rem; font-weight: 600; text-decoration: none; }
+    nav a:hover { color: var(--accent); }
 
+    main { max-width: 1040px; margin: 0 auto; padding: 0 32px; }
+
+    .hero {
+      min-height: 570px;
+      padding: 88px 0 82px;
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      align-items: center;
+      gap: clamp(48px, 8vw, 100px);
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3 { font-family: var(--serif); }
+    h1 { margin: 0; font-size: clamp(3.5rem, 8vw, 6.3rem); line-height: 0.93; letter-spacing: -0.045em; }
+    .chinese-name { margin-left: 0.15em; color: var(--muted); font-size: 0.42em; font-weight: 400; letter-spacing: 0; white-space: nowrap; }
+    .intro { max-width: 630px; margin: 28px 0 0; color: #405149; font-family: var(--serif); font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.55; }
+    .affiliation { margin: 20px 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+
+    .portrait-wrap { position: relative; }
+    .portrait-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 18px -18px -18px 18px;
+      border: 1px solid #a8bcb2;
+      border-radius: 48% 48% 8px 8px;
+    }
+    .portrait { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 48% 48% 8px 8px; filter: saturate(0.86) contrast(1.02); }
+
+    section { padding: 88px 0; scroll-margin-top: 60px; border-top: 1px solid var(--line); }
+    .section-grid { display: grid; grid-template-columns: 210px 1fr; gap: clamp(36px, 8vw, 96px); }
+    .section-label h2 { margin: 0; font-size: 1.65rem; line-height: 1.2; }
+    .section-number { display: block; margin-bottom: 8px; color: var(--accent); font: 700 0.75rem/1 var(--sans); letter-spacing: 0.14em; }
+    .section-content > :first-child { margin-top: 0; }
+    .section-content > :last-child { margin-bottom: 0; }
+    .lead { color: #30433a; font-family: var(--serif); font-size: 1.28rem; line-height: 1.7; }
+
+    .research-list { display: grid; gap: 18px; }
+    .research-card { padding: 28px 30px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+    .research-card h3 { margin: 0 0 9px; font-size: 1.35rem; }
+    .research-card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+
+    .publication { display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+    .publication:first-child { padding-top: 0; }
+    .pub-year { color: var(--accent); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; }
+    .publication h3 { margin: -5px 0 8px; font-size: 1.18rem; line-height: 1.45; }
+    .publication h3 a { color: var(--ink); text-decoration-color: #9eb9ad; }
+    .publication p { margin: 0; color: var(--muted); font-size: 0.88rem; line-height: 1.6; }
+
+    .contact-box { padding: 34px 38px; background: var(--accent-dark); color: #eef7f3; border-radius: 8px; }
+    .contact-box p { margin: 0 0 20px; font-family: var(--serif); font-size: 1.35rem; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    .contact-box a { color: #fff; font-size: 0.9rem; font-weight: 650; }
+
+    footer { max-width: 1040px; margin: 0 auto; padding: 30px 32px 46px; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--line); }
+
+    @media (max-width: 760px) {
+      .nav-inner { min-height: 60px; padding: 0 20px; }
+      nav ul { gap: 15px; overflow-x: auto; }
+      nav a { font-size: 0.78rem; }
+      nav li:nth-child(4) { display: none; }
+      main { padding: 0 22px; }
+      .hero { min-height: auto; padding: 58px 0 70px; grid-template-columns: 1fr; gap: 48px; }
+      h1 { font-size: clamp(3.4rem, 17vw, 5rem); }
+      .chinese-name { display: block; margin: 14px 0 0; font-size: 0.4em; }
+      .portrait-wrap { width: min(78vw, 300px); justify-self: center; }
+      section { padding: 64px 0; }
+      .section-grid { grid-template-columns: 1fr; gap: 30px; }
+      .publication { grid-template-columns: 48px 1fr; gap: 10px; }
+      .research-card { padding: 24px; }
+      .contact-box { padding: 28px 24px; }
+      footer { padding-inline: 22px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
 </head>
-
-
 <body>
+  <div class="site-nav">
+    <div class="nav-inner">
+      <a class="wordmark" href="#top">ZP</a>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#beyond">Beyond science</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
 
-<div class="container">
+  <main id="top">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Observational astronomer</p>
+        <h1>Ziming<br>Peng <span class="chinese-name" lang="zh-Hant">彭子茗</span></h1>
+        <p class="intro">I study how galaxies acquire their chemical identities through the physics of their interstellar medium.</p>
+        <p class="affiliation">PhD Candidate in Astronomy · Department of Physics<br>The Chinese University of Hong Kong</p>
+      </div>
+      <div class="portrait-wrap">
+        <img class="portrait" src="pfp.jpeg" alt="Portrait of Ziming Peng" width="310" height="388">
+      </div>
+    </header>
 
-<header>
+    <section id="about">
+      <div class="section-grid">
+        <div class="section-label"><span class="section-number">01</span><h2>About</h2></div>
+        <div class="section-content">
+          <p class="lead">I am a PhD candidate in observational astronomy at the Chinese University of Hong Kong.</p>
+          <p>My research focuses on the interstellar medium and the chemical evolution of galaxies using large spectroscopic surveys and integral-field spectroscopy. My supervisor is <a href="https://wp.phy.cuhk.edu.hk/teaching_staff/yan-renbin" target="_blank" rel="noopener">Renbin Yan</a>. I am a member of the <a href="https://www.sdss.org/" target="_blank" rel="noopener">SDSS</a> and <a href="https://wiki.amase-survey.org/" target="_blank" rel="noopener">AMASE</a> collaborations.</p>
+        </div>
+      </div>
+    </section>
 
-<img src="pfp.jpeg" alt="profile photo">
+    <section id="research">
+      <div class="section-grid">
+        <div class="section-label"><span class="section-number">02</span><h2>Research</h2></div>
+        <div class="research-list">
+          <article class="research-card">
+            <h3>Gas-phase metallicity in galaxies</h3>
+            <p>I study gas-phase metallicity with integral-field spectroscopic surveys such as SDSS-IV/MaNGA and SDSS-V/LVM. My work centres on direct-method abundance diagnostics and on improving strong-line calibrations.</p>
+          </article>
+          <article class="research-card">
+            <h3>Galaxy scaling relations</h3>
+            <p>I am interested in the mass–metallicity relation, the fundamental metallicity relation, and the role of star formation history in driving chemical evolution trends.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<div class="header-text">
+    <section id="publications">
+      <div class="section-grid">
+        <div class="section-label"><span class="section-number">03</span><h2>Selected<br>publications</h2></div>
+        <div class="section-content">
+          <article class="publication">
+            <div class="pub-year">2026</div>
+            <div>
+              <h3><a href="https://arxiv.org/abs/2603.05434" target="_blank" rel="noopener">Surprising increase of electron temperature in metal-rich star-forming region</a></h3>
+              <p><strong>Peng, Z.</strong>, Yan, R., Lin, Z., Ji, X., Lee, M. Y. L., &amp; Chen, Y. · arXiv:2603.05434</p>
+            </div>
+          </article>
+          <article class="publication">
+            <div class="pub-year">2025</div>
+            <div>
+              <h3><a href="https://www.aanda.org/articles/aa/abs/2025/11/aa56301-25/aa56301-25.html" target="_blank" rel="noopener">SDSS-IV MaNGA: Data-model discrepancy in temperature-sensitive line ratios for star-forming galaxies</a></h3>
+              <p><strong>Peng, Z.</strong>, Yan, R., Ji, X., Lin, Z., &amp; Lee, M. Y. L. · Astronomy &amp; Astrophysics, 703, A236</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<h1>Ziming Peng</h1>
+    <section id="beyond">
+      <div class="section-grid">
+        <div class="section-label"><span class="section-number">04</span><h2>Beyond science</h2></div>
+        <div class="section-content">
+          <p class="lead">Away from astronomy, I find pleasure in knitting and hiking.</p>
+          <p>I also serve as a resident tutor at <a href="https://www.shaw.cuhk.edu.hk/en/content/hostel-life" target="_blank" rel="noopener">Shaw College</a>, CUHK, enjoying the chaotic yet fun experience of living alongside undergraduates.</p>
+        </div>
+      </div>
+    </section>
 
-<p class="chinese-name">彭子茗</p>
+    <section id="contact">
+      <div class="section-grid">
+        <div class="section-label"><span class="section-number">05</span><h2>Contact</h2></div>
+        <div class="contact-box">
+          <p>Questions, collaborations, or just want to say hello?</p>
+          <div class="contact-links">
+            <a href="mailto:zmpeng@link.cuhk.edu.hk">zmpeng@link.cuhk.edu.hk ↗</a>
+            <a href="https://orcid.org/0009-0007-6697-8705" target="_blank" rel="noopener">ORCID 0009-0007-6697-8705 ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<p>
-PhD Candidate in Astronomy<br>
-Department of Physics<br>
-The Chinese University of Hong Kong
-</p>
-
-<nav>
-<a href="#About">About</a>
-<a href="#Research">Research</a>
-<a href="#Publications">Publications</a>
-<a href="#non-sci">Non-science</a>
-<a href="#Contact">Contact</a>
-</nav>
-
-</div>
-
-</header>
-
-
-<section id="About">
-
-<h2>About</h2>
-
-<p>
-I am a PhD candidate in observational astronomy at the Chinese University of Hong Kong. My research focuses on the interstellar medium and the chemical evolution of galaxies using large spectroscopic surveys and integral-field spectroscopy. My supervisor is <a href="https://wp.phy.cuhk.edu.hk/teaching_staff/yan-renbin"target="_blank">Renbin Yan</a>. I am a member of the <a href="https://www.sdss.org/"target="_blank">SDSS</a> collaboration and <a href="https://wiki.amase-survey.org/"target="_blank">AMASE</a> collaboration.
-
-</p>
-
-</section>
-
-
-
-<section id="Research">
-
-<h2>Research</h2>
-
-<h3>Gas-phase metallicity in galaxies</h3>
-
-<p>
-I study gas-phase metallicity measurements using integral-field spectroscopic surveys such as SDSS-IV/MaNGA and SDSS-V/LVM. My work focuses on direct-method abundance diagnostics. I have a broad interest in precise measurements of gas-phase abundances, for example, how to improve the strong-line calibrations and match them to the direct abundance.
-</p>
-<!-- , and the abundance discrepancy factor (ADF) between collisional excitation lines and metal recombination lines. -->
-
-<h3>Galaxy scaling relations</h3>
-
-<p>
-I am interested in galaxy scaling relations such as the mass - metallicity relation (MZR),
-the fundamental metallicity relation (FMR), and the role of star formation history in
-driving chemical evolution trends.
-</p>
-
-</section>
-
-
-
-<section id="Publications">
-
-<h2>Publications</h2>
-
-<p>
-[2] Peng, Z., Yan, R., Lin, Z., Ji, X., Lee, M. Y. L., & Chen, Y. (2026). <a href="https://arxiv.org/abs/2603.05434" target="_blank">Surprising increase of electron temperature in metal-rich star-forming region</a>. arXiv preprint arXiv:2603.05434. <br><br>
-[1] Peng, Z., Yan, R., Ji, X., Lin, Z., & Lee, M. Y. L. (2025). <a href = "https://www.aanda.org/articles/aa/abs/2025/11/aa56301-25/aa56301-25.html" target="_blank">SDSS-IV MaNGA: Data-model discrepancy in temperature-sensitive line ratios for star-forming galaxies</a>. Astronomy & Astrophysics, 703, A236. <br><br>
-</p>
-
-<!-- <p>
-Full publication list can be found here.
-</p>     -->
-
-</section>
-
-<section id="non-sci">
-
-<h2>Non-science</h2>
-
-<p>
-In my non-science time, I find pleasure in knitting and hiking. I serve as a resident tutor in <a href="https://www.shaw.cuhk.edu.hk/en/content/hostel-life" target="_blank"> Shaw College </a>, CUHK, enjoying the chaotic yet fun times of living alongside undergraduates.
-</p>
-
-</section>
-
-
-<section id="Contact">
-
-<h2>Contact</h2>
-
-<p>
-Email:<a href="mailto:zmpeng@link.cuhk.edu.hk">
-zmpeng@link.cuhk.edu.hk
-</a>
-</p>
-
-<p class="links">
-
-ORCID:
-<a href="https://orcid.org/0009-0007-6697-8705"target="_blank">
-0009-0007-6697-8705
-</a>
-
-<br><br>
-
-<!-- ADS:
-<a href="https://ui.adsabs.harvard.edu/">
-NASA ADS
-</a> -->
-
-<!-- <br><br> -->
-
-</p>
-
-</section>
-
-
-
-<footer>
-
-<p>
-© 2026 Ziming Peng
-</p>
-
-</footer>
-
-
-</div>
-
+  <footer>© 2026 Ziming Peng · Built with care under the same sky.</footer>
 </body>
 </html>
